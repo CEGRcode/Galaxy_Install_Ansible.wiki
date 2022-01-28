@@ -1,0 +1,25 @@
+To Install galaxy on a separate volume from OS follow these steps.
+
+1- Create a new empty volume in OpenStack. Volumes->Create Volume
+
+2- Attach The created volume to an instance Volums->select your volume->Manage Attachment
+
+3-ssh to the instance to which new Volume is attached and type 'lsblk' to see new volume which is likely /dev/vdb
+
+4- mkfs -t xfs /dev/vdb which creates filesystems based on XFS format which is an expandable disk format
+
+5-make a directory where is the mounting point of the new volume. `sudo mkdir /mnt/mountpoint`
+
+6- protect the mountpoint directory. `sudo chattr +i /mnt/mountpoint`
+
+7- Mount the Volume. `sudo mount /dev/vdb /mnt/mountpoint`
+
+8- make the mount automatic after the reboot. 
+
+vi /etc/fstab  add the line. "/dev/vdb /mnt/mountpoint ext4 defaults,nofail" 
+
+Make sure the four entries are tab separated.
+
+Change the root directory of galaxy based on the name of the mount directory for example it can be:
+
+`/mnt/mountpoint/srv/galaxy`
