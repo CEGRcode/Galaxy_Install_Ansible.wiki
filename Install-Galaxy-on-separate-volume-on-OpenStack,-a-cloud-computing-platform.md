@@ -16,10 +16,18 @@ To Install galaxy on a separate volume from OS follow these steps.
 
 8- make the mount automatic after the reboot. 
 
-vi /etc/fstab  add the line. "/dev/vdb /mnt/mountpoint ext4 defaults,nofail" 
+vi /etc/fstab  add the line. "/dev/vdb /mnt/mountpoint xfs defaults,nofail" 
 
 Make sure the four entries are tab separated.
 
 Change the root directory of galaxy based on the name of the mount directory for example it can be:
 
 `/mnt/mountpoint/srv/galaxy`
+
+References:
+
+1- https://www.cac.cornell.edu/wiki/index.php?title=Volumes#Create
+
+2- https://www.cac.cornell.edu/wiki/index.php?title=Volumes#Attach
+
+3- https://www.cac.cornell.edu/wiki/index.php?title=Red_Cloud_Linux_Instances#Initialize_and_Mount_a_Volume
