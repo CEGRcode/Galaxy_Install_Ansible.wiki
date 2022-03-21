@@ -15,9 +15,9 @@
 2-compute->instances->Associate floating IP.
 Associate a floating IP which has a hostname assgined to it already, or associate one of the available floating IPs and then ask form CAC helpdesk for a hostname for the selected floating IP.
 
+3- ssh to that machine with key you already defined when spinned the instance  `ssh -i AliN.pem ubuntu@galaxy.egc.cac.cornell.edu` and then type `lsblk`. Something like this should show up. Make sure the volume is one you asked for.
 
-
-
+<img width="618" alt="Screen Shot 2022-03-21 at 12 25 07 PM" src="https://user-images.githubusercontent.com/14810328/159305616-78f82e6d-1adc-4230-8d75-8e921f34df3f.png">
 
 
 
