@@ -1,3 +1,5 @@
+1-Compute->Instances->Launch Instance
+
 <img width="687" alt="Screen Shot 2022-03-21 at 11 32 10 AM" src="https://user-images.githubusercontent.com/14810328/159295399-cfc03759-8a81-49c0-9ea5-39728c459b08.png">
 <img width="718" alt="Screen Shot 2022-03-21 at 11 33 08 AM" src="https://user-images.githubusercontent.com/14810328/159295620-bb28c4e0-e443-4e1b-ba08-60d45ad67a57.png">
 <img width="732" alt="Screen Shot 2022-03-21 at 11 34 43 AM" src="https://user-images.githubusercontent.com/14810328/159295907-5223ea7b-dba8-4967-94d4-fafe98f700d6.png">
@@ -8,6 +10,13 @@
 <img width="959" alt="Screen Shot 2022-03-21 at 11 44 16 AM" src="https://user-images.githubusercontent.com/14810328/159297888-431ce315-f66d-4778-abcd-4391f3d791b2.png">
 <img width="955" alt="Screen Shot 2022-03-21 at 11 45 57 AM" src="https://user-images.githubusercontent.com/14810328/159298234-cf795842-13e6-4c76-b7c2-845482e3c455.png">
 <img width="955" alt="Screen Shot 2022-03-21 at 11 47 33 AM" src="https://user-images.githubusercontent.com/14810328/159298517-54b0e36c-45b6-4fd1-8d36-bb79904bbaed.png">
+
+
+2-compute->instances->Associate floating IP.
+Associate a floating IP which has a hostname assgined to it already, or associate one of the available floating IPs and then ask form CAC helpdesk for a hostname for the selected floating IP.
+
+
+
 
 
 
