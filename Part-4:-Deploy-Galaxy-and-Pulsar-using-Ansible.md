@@ -1,0 +1,1 @@
+Follow the README.md file in this repository to deploy Galaxy and Pulsar on the spinned up machines explained in Part 1, part 2 and Part 3 of the wiki pages of this repository
