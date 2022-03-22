@@ -1,4 +1,4 @@
-This Part assumes Part 1 through 6 are already completed and you have a running instance of Galaxy and shedtools and local tools for ChIP-exo pipeline is already installed.
+This Part assumes Part 1 through 6 are already completed and you have a running instance of Galaxy and shedtools and local tools for ChIP-exo pipeline are already installed.
 
 1- Download the workflow to a machine which has a graphical interface to open Galaxy web browser
 
