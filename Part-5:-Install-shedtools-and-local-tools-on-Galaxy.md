@@ -28,4 +28,4 @@ https://github.com/CEGRcode/scriptmanager-galaxy_tools
 
 https://github.com/CEGRcode/pegr-galaxy_tools ->branch py3
 
-https://github.com/CEGRcode/general-galaxy_tools
+https://github.com/CEGRcode/ChIP_general-galaxy_tools
