@@ -22,10 +22,12 @@ and the pairedPEGR003_tools.yml is under `ephemeris_tool_installation` folder in
 
 ### Install tools not available on Galaxy toolshed:
 
-After you are done with installing tools available in Galaxy shedtools, local tools needs to be installed. Follow the README files of the below 3 repositories to install them.
+After you are done with installing tools available in Galaxy shedtools, local tools needs to be installed. Follow the README files of the below 4 repositories to install them.
 
 https://github.com/CEGRcode/scriptmanager-galaxy_tools
 
 https://github.com/CEGRcode/pegr-galaxy_tools ->branch py3
+
+https://github.com/CEGRcode/stencil-galaxy_tools
 
 https://github.com/CEGRcode/ChIP_general-galaxy_tools
