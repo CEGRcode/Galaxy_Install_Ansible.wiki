@@ -26,7 +26,7 @@ After you are done with installing tools available in Galaxy shedtools, local to
 
 https://github.com/CEGRcode/scriptmanager-galaxy_tools
 
-https://github.com/CEGRcode/pegr-galaxy_tools ->branch py3
+https://github.com/CEGRcode/pegr-galaxy_tools 
 
 https://github.com/CEGRcode/stencil-galaxy_tools
 
